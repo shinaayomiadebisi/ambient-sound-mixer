@@ -4,4 +4,6 @@ This is the HTML/CSS/Audio only. This is the starting point in the course projec
 
 You can clone the repo or if you are new to Git, just download the ZIP file by clicking the "Code" button on the main repo page and then "Download ZIP"
 
-![Tutorial Link](https://www.youtube.com/watch?v=e-hGCPaRZYk&t=732s)
+[Tutorial Link](https://www.youtube.com/watch?v=e-hGCPaRZYk&t=732s)
+
+![Ambient Sound Mixer Screenshot](screen.png)
